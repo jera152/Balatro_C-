@@ -7,11 +7,21 @@ namespace balatro2627.Classes
 {
     public class Card
     {
-        Rank number;
+        
+        public Rank number;
+        public Suit suit;
 
-        suit suit;
+        
+        public Card(Rank number, Suit suit)
+        {
+            this.number = number;
+            this.suit = suit;
+        }
 
-
-    }    
-    
+        
+        public void printMe()
+        {
+            Console.WriteLine(number + " of " + suit);
+        }
+    }
 }
