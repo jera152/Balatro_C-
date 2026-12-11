@@ -6,17 +6,13 @@ namespace balatro2627
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Deck myDeck = new Deck();
 
-            Console.WriteLine("hoi klas 2");
-           
+            Console.WriteLine("Aantal kaarten: " + myDeck.availableCards.Count);
 
-            int cookies = 5;
-            float test = 5.5f;
-
-            Card mijnkaart= new Card("King", "Hearts");
-            mijnkaart.printMe();
-
+            foreach (Card card in myDeck.availableCards)
+            {
+                card.printMe();
+            }
         }
     }
-}
