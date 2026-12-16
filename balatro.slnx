@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="balatro/balatro.csproj" />
+  <Project Path="BalatroTests/BalatroTests.csproj" />
 </Solution>

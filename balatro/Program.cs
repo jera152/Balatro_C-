@@ -1,4 +1,4 @@
-﻿using balatro2627.Classes;
+using balatro2627.Classes;
 
 namespace balatro2627
 {
@@ -16,3 +16,4 @@ namespace balatro2627
             }
         }
     }
+}

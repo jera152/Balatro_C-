@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|solutionrelative:balatro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatro\\enums\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|solutionrelative:balatro\\enums\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatro\\classes\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|solutionrelative:balatro\\classes\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatro\\classes\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|solutionrelative:balatro\\classes\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatro\\enums\\suit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB4C60A-77F2-98CE-9188-3FA2630B3B1E}|balatro\\balatro.csproj|solutionrelative:balatro\\enums\\suit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86D1A9E4-E5D5-4E04-BF62-88B8D9861178}|BalatroTests\\BalatroTests.csproj|c:\\users\\jeray\\source\\repos\\balatro_c-\\balatrotests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86D1A9E4-E5D5-4E04-BF62-88B8D9861178}|BalatroTests\\BalatroTests.csproj|solutionrelative:balatrotests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\BalatroTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "BalatroTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\BalatroTests\\UnitTest1.cs",
+              "RelativeToolTip": "BalatroTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:45:26.052Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "suit.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Enums\\suit.cs",
+              "RelativeDocumentMoniker": "balatro\\Enums\\suit.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Enums\\suit.cs",
+              "RelativeToolTip": "balatro\\Enums\\suit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:46:39.077Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Program.cs",
+              "RelativeDocumentMoniker": "balatro\\Program.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Program.cs",
+              "RelativeToolTip": "balatro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T09:13:44.525Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Classes\\Deck.cs",
+              "RelativeDocumentMoniker": "balatro\\Classes\\Deck.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Classes\\Deck.cs",
+              "RelativeToolTip": "balatro\\Classes\\Deck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:46:32.91Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rank.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Enums\\Rank.cs",
+              "RelativeDocumentMoniker": "balatro\\Enums\\Rank.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Enums\\Rank.cs",
+              "RelativeToolTip": "balatro\\Enums\\Rank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:46:37.97Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Classes\\Card.cs",
+              "RelativeDocumentMoniker": "balatro\\Classes\\Card.cs",
+              "ToolTip": "C:\\Users\\jeray\\source\\repos\\Balatro_C-\\balatro\\Classes\\Card.cs",
+              "RelativeToolTip": "balatro\\Classes\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:46:31.361Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

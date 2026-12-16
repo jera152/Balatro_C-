@@ -1,0 +1,77 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace balatro2627.Classes
+{
+	public class Hand
+	{
+		private List<Card> cards = new List<Card>();
+		private List<Card> selectedCards = new List<Card>();
+
+		public IReadOnlyList<Card> Cards => cards.AsReadOnly();
+		public IReadOnlyList<Card> SelectedCards => selectedCards.AsReadOnly();
+
+		public bool AddCard(Card card)
+		{
+			ArgumentNullException.ThrowIfNull(card);
+
+			if (cards.Contains(card))
+				return false;
+
+			cards.Add(card);
+			return true;
+		}
+
+		public bool SelectCard(Card card)
+		{
+			if (card is null || !cards.Contains(card))
+				return false;
+
+			if (selectedCards.Contains(card))
+				return false;
+
+			selectedCards.Add(card);
+			return true;
+		}
+
+		public bool DeselectCard(Card card)
+		{
+			if (card is null)
+				return false;
+
+			return selectedCards.Remove(card);
+		}
+
+		public bool IsSelectionValid()
+		{
+			if (selectedCards.Count == 0)
+				return false;
+
+			foreach (Card card in selectedCards)
+			{
+				if (!cards.Contains(card))
+					return false;
+			}
+
+			return true;
+		}
+
+		public IReadOnlyList<Card> GetSelectedCardsForScoring()
+		{
+			if (!IsSelectionValid())
+				throw new InvalidOperationException("Selecteer minimaal één kaart uit je hand voordat je de score berekent.");
+
+			return SelectedCards;
+		}
+
+		public int CalculateSelectedScore()
+		{
+			int score = 0;
+
+			foreach (Card card in GetSelectedCardsForScoring())
+				score += card.ScoreValue;
+
+			return score;
+		}
+	}
+}
